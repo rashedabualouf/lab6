@@ -1,0 +1,158 @@
+# Lab Task: Applying the Four Major Editing Passes
+
+**Name:** Rashed Osama Abu Alouf  
+**ID:** 202220468  
+**Title:** Setup App
+
+---
+
+## Part 1: Original Document (Before Editing)
+
+To run the system you should install things first maybe Python or something like that and also Git is useful.
+
+Then clone repo and after that do commands.
+
+Open terminal and type:
+
+```bash
+git clone project-url
+```
+
+Then go to folder and run app using python main file or something like that.
+
+Sometimes it doesn't work so install libraries if needed.
+
+Run command:
+
+```bash
+python app.py
+```
+
+If error happens check internet.
+
+The system is for managing users and it has many features and is very good and useful for companies and students also.
+
+---
+
+## Part 2: Edited Document (After Editing)
+
+# Application Setup Guide
+
+### 1. Prerequisites
+
+Before starting, make sure you have installed:
+
+1. Python 3.8 or higher.
+2. Git.
+3. An active internet connection.
+
+### 2. Installation Steps
+
+**Step 1: Clone the repository**
+
+Open the terminal and execute the following command:
+
+```bash
+git clone https://github.com/username/project.git
+```
+
+**Step 2: Navigate to the project folder**
+
+```bash
+cd project
+```
+
+**Step 3: Install the required dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Running the Application
+
+To start the application, execute:
+
+```bash
+python app.py
+```
+
+### 4. Troubleshooting
+
+If you encounter errors, try the following solutions:
+
+1. Make sure Python is installed correctly.
+2. Check that your Python version is compatible.
+3. Ensure that all required libraries are installed.
+4. Check your internet connection.
+5. Make sure you are running the commands inside the correct project folder.
+
+### 5. Application Description
+
+This application is designed to manage users efficiently. It is useful for companies, organizations, and students.
+
+---
+
+## Part 3: Explanation of Changes
+
+### 1. Technical Accuracy
+
+1. Added specific installation commands.
+2. Corrected unclear technical instructions.
+3. Specified the required software.
+4. Removed vague expressions such as "or something like that."
+
+### 2. Completeness
+
+1. Added a prerequisites section.
+2. Included repository cloning instructions.
+3. Added the project directory navigation step.
+4. Included dependency installation.
+5. Added troubleshooting instructions.
+
+### 3. Structure and Organization
+
+1. Divided the document into clear sections.
+2. Added headings and subheadings.
+3. Organized installation instructions into numbered steps.
+4. Separated running instructions from troubleshooting.
+
+### 4. Clarity and Brevity
+
+1. Used simple and professional language.
+2. Removed unnecessary words.
+3. Replaced unclear sentences with direct instructions.
+4. Improved readability and consistency.
+
+---
+
+## Part 4: Conclusion
+
+The four major editing passes improve the quality of technical documentation.
+
+- **Technical Accuracy:** Ensures that instructions are correct.
+- **Completeness:** Ensures that all necessary information is included.
+- **Structure:** Makes the document organized and easy to follow.
+- **Clarity and Brevity:** Makes the instructions simple and understandable.
+
+By applying these four passes, technical writers can create professional and useful documentation.
+
+---
+
+## Part 5: Assessment Rubric
+
+| Criteria | Marks |
+|---|---:|
+| Technical Accuracy | 25 |
+| Completeness | 25 |
+| Structure | 25 |
+| Clarity and Brevity | 25 |
+| **Total** | **100** |
+
+---
+
+## Bonus Task: GitHub
+
+The project documentation is prepared in Markdown format and can be uploaded to GitHub as a `README.md` file.
+
+This allows users and developers to understand the project, install the required dependencies, and run the application easily.
+
